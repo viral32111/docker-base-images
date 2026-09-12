@@ -6,7 +6,7 @@
 # https://unofficial-builds.nodejs.org/download/release/v20.7.0/SHASUMS256.txt
 
 # Start from Alpine Linux
-FROM ghcr.io/viral32111/alpine:3.23
+FROM ghcr.io/viral32111/alpine:3.24
 
 # Configuration
 ARG NODEJS_VERSION=24.19.0 \

@@ -44,12 +44,13 @@ The following changes have been made within these images:
 | [Alpine Linux 3.21](https://alpinelinux.org/) | 3.21.7 | [`ghcr.io/viral32111/alpine:3.21`](https://github.com/viral32111/docker-base-images/pkgs/container/alpine) | |
 | [Alpine Linux 3.22](https://alpinelinux.org/) | 3.22.5 | [`ghcr.io/viral32111/alpine:3.22`](https://github.com/viral32111/docker-base-images/pkgs/container/alpine) | |
 | [Alpine Linux 3.23](https://alpinelinux.org/) | 3.23.5 | [`ghcr.io/viral32111/alpine:3.23`](https://github.com/viral32111/docker-base-images/pkgs/container/alpine) | |
+| [Alpine Linux 3.24](https://alpinelinux.org/) | 3.24.1 | [`ghcr.io/viral32111/alpine:3.24`](https://github.com/viral32111/docker-base-images/pkgs/container/alpine) | |
 
 ## Java
 
 These images use Java from [Adoptium Temurin](https://adoptium.net/temurin/releases/), and will always use the latest stable version for each major release.
 
-These images are based on both Ubuntu 26.04 and Alpine Linux 3.23, for 64-bit x86.
+These images are based on both Ubuntu 26.04 and Alpine Linux 3.24, for 64-bit x86.
 
 | Title | Version | Image name & tag | Note |
 | ----- | ------- | ---------------- | ---- |
@@ -68,7 +69,7 @@ These images are based on both Ubuntu 26.04 and Alpine Linux 3.23, for 64-bit x8
 
 ## .NET
 
-These images are based on both Ubuntu 26.04 and Alpine Linux 3.23, for 64-bit x86.
+These images are based on both Ubuntu 26.04 and Alpine Linux 3.24, for 64-bit x86.
 
 | Title | Version | Image name & tag | Note |
 | ----- | ------- | ---------------- | ---- |
@@ -84,7 +85,7 @@ These images are based on both Ubuntu 26.04 and Alpine Linux 3.23, for 64-bit x8
 
 ## Node.js
 
-These images are based on both Ubuntu 26.04 and Alpine Linux 3.23, for 64-bit x86.
+These images are based on both Ubuntu 26.04 and Alpine Linux 3.24, for 64-bit x86.
 
 | Title | Version | Image name & tag | Note |
 | ----- | ------- | ---------------- | ---- |

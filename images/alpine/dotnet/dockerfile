@@ -4,7 +4,7 @@
 # https://learn.microsoft.com/en-gb/dotnet/core/install/linux-alpine#dependencies
 
 # Start from Alpine
-FROM ghcr.io/viral32111/alpine:3.23
+FROM ghcr.io/viral32111/alpine:3.24
 
 # Configure version & directory
 ARG DOTNET_VERSION=10.0.1 \

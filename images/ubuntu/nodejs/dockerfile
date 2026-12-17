@@ -4,11 +4,11 @@
 # https://nodejs.org/dist/v20.7.0/SHASUMS256.txt.asc
 
 # Start from Ubuntu
-FROM ghcr.io/viral32111/ubuntu:26.04
+FROM ghcr.io/viral32111/ubuntu:26.10
 
 # Configure the version & directory
-ARG NODEJS_VERSION=24.19.0 \
-	NODEJS_CHECKSUM=f625d97cd707df4ff96254916fbc5ff014f09c09effe5a1e0ca8f6d41a8789d4 \
+ARG NODEJS_VERSION=24.24.0 \
+	NODEJS_CHECKSUM=dde10a3a9dc4b3a942ecd0aef322dd9ed3ad869eebe7988cfba8101efd6ea937 \
 	NODEJS_DIRECTORY=/opt/nodejs
 
 # Download & extract the pre-built binaries

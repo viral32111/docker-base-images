@@ -8,10 +8,10 @@
 # https://github.com/adoptium/temurin19-binaries/releases/download/jdk-19.0.1%2B10/OpenJDK19U-jre_x64_linux_hotspot_19.0.1_10.tar.gz
 
 # Start from Ubuntu
-FROM ghcr.io/viral32111/ubuntu:26.04
+FROM ghcr.io/viral32111/ubuntu:26.10
 
 # Configure the Java version & directory
-ARG JAVA_VERSION=25.0.4+7 \
+ARG JAVA_VERSION=25.0.5.1+2 \
 	JAVA_DIRECTORY=/opt/java
 
 # Download Eclipse Temurin's Java from Adoptium

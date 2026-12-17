@@ -4,10 +4,10 @@
 # https://learn.microsoft.com/en-gb/dotnet/core/install/linux-ubuntu-2210#dependencies
 
 # Start from Ubuntu
-FROM ghcr.io/viral32111/ubuntu:26.04
+FROM ghcr.io/viral32111/ubuntu:26.10
 
 # Configure version & directory
-ARG DOTNET_VERSION=10.0.1 \
+ARG DOTNET_VERSION=10.0.16 \
 	DOTNET_DIRECTORY=/opt/dotnet
 
 # Download & install .NET Runtime
